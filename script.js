@@ -28,12 +28,11 @@
     }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
     revealItems.forEach(item => revealObserver.observe(item));
   }
-  const form = document.querySelector('#enquiry-form');
   if (form) form.addEventListener('submit', event => {
     event.preventDefault();
     if (!form.reportValidity()) return;
     const status = document.querySelector('#form-status');
-    status.textContent = 'The form layout is ready. Message delivery will be enabled when the backend is connected.';
+    status.textContent = '';
     status.style.display = 'block';
   });
 })();
